@@ -45,7 +45,7 @@
   "peerDependencies": {
     "n8n-workflow": "*"
   },
-  "docspellVersion": "0.43.0",
+  "docspellVersion": "0.44.0",
   "n8n": {
     "n8nNodesApiVersion": 1,
     "credentials": [
@@ -87,5 +87,5 @@
       }
     }
   },
-  "n8nWorkflowVersion": "2.50.8"
+  "n8nWorkflowVersion": "2.50.11"
 }
